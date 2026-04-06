@@ -1,0 +1,409 @@
+/* ===========================
+   زخرفة | Zakhrafah — Styles
+   =========================== */
+
+:root {
+  --gold: #C9A84C;
+  --gold-dim: #a08840;
+  --gold-light: #C9A84C44;
+  --gold-xlight: #C9A84C22;
+  --gold-border: #C9A84C33;
+  --dark: #1a1610;
+  --dark-text: #f0e6c8;
+  --dark-muted: #9e8f70;
+  --dark-faint: #7a6d50;
+  --dark-footer: #5a5040;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+  direction: rtl;
+  background: #fff;
+  color: #1a1610;
+}
+
+/* ── Navigation ── */
+nav {
+  background: var(--dark);
+  padding: 18px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 0.5px solid var(--gold-light);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 2px;
+  font-family: serif;
+  line-height: 1;
+}
+
+.logo-sub {
+  font-size: 10px;
+  color: var(--gold-dim);
+  letter-spacing: 3px;
+  display: block;
+  text-align: center;
+  margin-top: 2px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: var(--dark-text);
+  font-size: 13px;
+  text-decoration: none;
+  opacity: 0.85;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+  opacity: 1;
+}
+
+/* ── Hero ── */
+.hero {
+  background: var(--dark);
+  text-align: center;
+  padding: 72px 32px 64px;
+  border-bottom: 0.5px solid var(--gold-border);
+}
+
+.hero-tag {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  font-weight: 700;
+  color: var(--dark-text);
+  font-family: serif;
+  line-height: 1.3;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 15px;
+  color: var(--dark-muted);
+  max-width: 480px;
+  margin: 0 auto 32px;
+  line-height: 1.8;
+}
+
+.hero-btns {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+/* ── Buttons ── */
+.btn-gold {
+  background: var(--gold);
+  color: var(--dark);
+  padding: 12px 32px;
+  border: none;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 2px;
+  letter-spacing: 1px;
+  font-family: inherit;
+  transition: opacity 0.2s;
+}
+
+.btn-gold:hover {
+  opacity: 0.88;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--gold);
+  padding: 12px 32px;
+  border: 0.5px solid var(--gold);
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 2px;
+  letter-spacing: 1px;
+  font-family: inherit;
+  transition: background 0.2s;
+}
+
+.btn-outline:hover {
+  background: var(--gold-xlight);
+}
+
+/* ── Occasions Section ── */
+.section {
+  padding: 64px 32px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1610;
+  font-family: serif;
+  margin-bottom: 8px;
+}
+
+.section-sub {
+  text-align: center;
+  font-size: 13px;
+  color: var(--dark-muted);
+  letter-spacing: 3px;
+  margin-bottom: 48px;
+}
+
+.occasions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.occasion-card {
+  background: #fff;
+  border: 0.5px solid var(--gold-light);
+  border-radius: 4px;
+  padding: 28px 16px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.occasion-card:hover {
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.occasion-icon {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.occasion-card h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a1610;
+  margin-bottom: 6px;
+}
+
+.occasion-card p {
+  font-size: 12px;
+  color: #6b6b6b;
+  line-height: 1.6;
+}
+
+/* ── Why Us Section ── */
+.services-section {
+  background: var(--dark);
+  padding: 64px 32px;
+}
+
+.services-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--dark-text);
+  font-family: serif;
+  margin-bottom: 8px;
+}
+
+.services-sub {
+  text-align: center;
+  font-size: 12px;
+  color: var(--dark-faint);
+  letter-spacing: 3px;
+  margin-bottom: 48px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1px;
+  background: var(--gold-xlight);
+  border: 0.5px solid var(--gold-border);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.service-item {
+  background: var(--dark);
+  padding: 28px 20px;
+  text-align: center;
+}
+
+.service-item h4 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+.service-item p {
+  font-size: 12px;
+  color: var(--dark-faint);
+  line-height: 1.7;
+}
+
+/* ── Contact Section ── */
+.contact-section {
+  padding: 64px 32px;
+  text-align: center;
+}
+
+.contact-card {
+  max-width: 500px;
+  margin: 0 auto;
+  background: #fff;
+  border: 0.5px solid #C9A84C55;
+  border-radius: 4px;
+  padding: 40px 32px;
+}
+
+.contact-card h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1610;
+  font-family: serif;
+  margin-bottom: 8px;
+}
+
+.contact-card > p {
+  font-size: 13px;
+  color: #6b6b6b;
+  margin-bottom: 28px;
+  line-height: 1.7;
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding: 14px 16px;
+  background: #f7f4ef;
+  border-radius: 4px;
+}
+
+.contact-row span {
+  font-size: 13px;
+  color: #1a1610;
+}
+
+.contact-row .lbl {
+  font-size: 11px;
+  color: #6b6b6b;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.contact-icon {
+  width: 36px;
+  height: 36px;
+  background: var(--gold-xlight);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wa-btn {
+  width: 100%;
+  background: var(--gold);
+  color: var(--dark);
+  padding: 14px;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 2px;
+  margin-top: 8px;
+  font-family: inherit;
+  letter-spacing: 1px;
+  transition: opacity 0.2s;
+}
+
+.wa-btn:hover {
+  opacity: 0.88;
+}
+
+/* ── Footer ── */
+.footer {
+  background: var(--dark);
+  text-align: center;
+  padding: 24px;
+  border-top: 0.5px solid var(--gold-border);
+  font-size: 12px;
+  color: var(--dark-footer);
+}
+
+.footer span {
+  color: var(--gold);
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  nav {
+    padding: 14px 16px;
+  }
+
+  .nav-links {
+    gap: 14px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 48px 20px 40px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .section {
+    padding: 48px 16px;
+  }
+
+  .services-section {
+    padding: 48px 16px;
+  }
+
+  .contact-section {
+    padding: 48px 16px;
+  }
+
+  .contact-card {
+    padding: 28px 20px;
+  }
+
+  .occasions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
